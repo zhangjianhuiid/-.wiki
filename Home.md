@@ -1,4 +1,4 @@
-Welcome to the - wiki!
+****______****Welcome to the - wiki!
 1. * 324242> 
 ***
 23232* 
